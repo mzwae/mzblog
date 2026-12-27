@@ -5,7 +5,7 @@ categories: [Batteries, Machine Learning]
 tags: [battery management system, sensors, sensor fusion, drift, reinforcement learning]
 description: Why battery models need trustworthy sensors, and a simple way to down-weight a drifting one.
 mermaid: true
-published: true
+published: false
 ---
 
 

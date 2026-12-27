@@ -332,7 +332,7 @@ The data snapshot is pinned (commit `9fab77d0493d542b4544bc2526341389d9e19f74`).
 | `vcdb_step6_robustness.ipynb` | Years, typos and time shift |
 | `vcdb_step7_figures.ipynb` | All figures in this post |
 
-[Add the GitHub link, Colab links and library versions.] VCDB is released under CC BY-SA 4.0. Derived data that I share keeps the same licence and credits Verizon.
+[GitHub link, Colab links and library versions.](https://github.com/mzwae/transformers-text-classification-using-bert) VCDB is released under CC BY-SA 4.0. Derived data that I share keeps the same licence and credits Verizon.
 
 ## 9. Conclusion
 
